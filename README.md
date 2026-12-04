@@ -1,7 +1,12 @@
-# Gerenciamento de Imóveis — 0.35.0
+# Gerenciamento de Imóveis — 0.35.1
 
 Quatro telas: Imóveis, Campos, Histórico e Configurações.
 Ordens de serviço estão na extensão `evotalks.ordens-servico`.
+
+## 0.35.1 — Cabeçalho da tela Imóveis
+
+- Todos os títulos de coluna da tabela de Imóveis ficam alinhados à esquerda, com a mesma fonte e peso, e o funil ▾ logo depois do texto. Valor e Funções deixam de ficar à direita só no cabeçalho.
+- As células do corpo não mudaram: valores em R$ continuam à direita. Campos personalizados também não herdam mais o alinhamento à direita no cabeçalho.
 
 ## 0.35.0 — Colunas da tela Imóveis
 

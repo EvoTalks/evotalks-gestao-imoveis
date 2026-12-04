@@ -51,7 +51,8 @@ try {
  await b.avaliar(()=>{const l=[...document.querySelectorAll('.gi-col-editor-linha')].find(l=>l.textContent.includes('Possui restrição?'));l.querySelector('[data-vertical]').click();l.querySelector('[data-alinhamento="centro"]').click();});
  await b.clicar('.gi-modal [data-ok]');
  await b.esperar(()=>!document.querySelector('.gi-modal'));
- assert.equal(await b.avaliar(()=>document.querySelector('th[data-coluna="campo:1"]').classList.contains('gi-alinha-centro')),true);
+ assert.equal(await b.avaliar(()=>document.querySelector('th[data-coluna="campo:1"]').classList.contains('gi-alinha-esquerda')),true,'cabeçalho segue sempre à esquerda (gi-cabecalho-001)');
+ assert.equal(await b.avaliar(()=>document.querySelector('#gi-corpo td[data-coluna="campo:1"]').classList.contains('gi-alinha-centro')),true,'corpo segue o alinhamento escolhido');
  assert.equal(await b.avaliar(()=>getComputedStyle(document.querySelector('th[data-coluna="campo:1"] .gi-col-titulo')).writingMode),'vertical-rl');
  await b.clicar('#b-limpar'); await esperar();
  await b.preencher('#f-estado','preenchido'); await b.esperar(()=>document.querySelector('#gi-resumo').textContent.includes('65 imóveis'));
